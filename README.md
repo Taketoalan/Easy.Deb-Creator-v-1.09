@@ -1,7 +1,7 @@
 
 # Easy .Deb Creator v1.09
 
-![icono](/icon/easy_deb_creator.png)
+![icono](/icon/icon.png)
 
 El programa crea una estructura válida de paquete Debian (DEBIAN/control), 
 copia los archivos o directorios seleccionados a la ruta de instalación 
@@ -48,6 +48,8 @@ Selector de ícono: Copia el ícono seleccionado (recomendado PNG de 256x256 px)
 Opción "Crear lanzador (.desktop)": Genera automáticamente <nombre_paquete>.desktop en /usr/share/applications/ apuntando al ejecutable en <ruta_destino>/<nombre_archivo> y al ícono instalado.
 
 Permisos correctos para .deb: Asigna 755 a directorios y 644 a archivos .desktop e íconos, evitando advertencias de dpkg-deb.
+
+![img]()
 
 ## Compilación y ejecución
 
