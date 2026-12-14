@@ -33,6 +33,8 @@ Luego inicia el programa con:
 
 ./easy_deb_creator
 
+![img](/img/img1.png)
+
 ## Notas de uso rápido
 
 Nombre del paquete: Debian exige que el nombre del paquete esté en minúsculas, sin espacios y solo use letras, números o guiones (-).
@@ -49,7 +51,6 @@ Opción "Crear lanzador (.desktop)": Genera automáticamente <nombre_paquete>.de
 
 Permisos correctos para .deb: Asigna 755 a directorios y 644 a archivos .desktop e íconos, evitando advertencias de dpkg-deb.
 
-![img]()
 
 ## Compilación y ejecución
 
