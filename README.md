@@ -1,6 +1,8 @@
 
 # Easy .Deb Creator v1.09
 
+![icono](/icon/easy_deb_creator.png)
+
 El programa crea una estructura válida de paquete Debian (DEBIAN/control), 
 copia los archivos o directorios seleccionados a la ruta de instalación 
 que elijas dentro del sistema (por defecto /usr/local/bin/) y ejecuta 
